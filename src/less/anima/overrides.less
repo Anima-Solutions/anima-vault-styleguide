@@ -110,3 +110,10 @@ a[href*="passbolt.com/pricing"],
 a[href*="passbolt.com/contact/pro"] {
   display: none !important;
 }
+
+// Checkbox marcado, como no DS (shadcn): caixa na cor primary e visto em primary-foreground.
+// No upstream o fundo não muda ao marcar; com o fundo escuro do Vault o visto escuro ficava invisível.
+.checkbox input[type=checkbox]:checked {
+  background: var(--primary);
+  box-shadow: inset 0 0 0 1.5px var(--primary);
+}

@@ -17,7 +17,7 @@ A orquestração (sync do Design System, geração de assets, textos de marca, b
 | `src/less/anima/ds/VERSION` | Versão do DS sincronizada | **Gerado** |
 | `src/fonts/anima/` | woff2 da Inter + `OFL.txt` | **Gerado** |
 | `src/less/anima/colors.less` | Tokens do DS → variáveis do Passbolt (paleta do Midgar + ~80 variáveis semânticas + raios) | À mão |
-| `src/less/anima/overrides.less` | Tipografia, elevação, aviso AGPL no rodapé, recursos Pro desabilitados e upsell oculto (sobreposição, sem editar arquivos base) | À mão |
+| `src/less/anima/overrides.less` | Tipografia, elevação, aviso AGPL no rodapé, checkbox marcado no padrão do DS, recursos Pro desabilitados e upsell oculto (sobreposição, sem editar arquivos base) | À mão |
 | `src/less/anima/anima.less` | Junta tudo; importado no fim de cada entrada do tema | À mão |
 | `src/less/themes/anima/*.less` | Entradas do tema: cópia das do Midgar + `@import "../../anima/anima.less"` | À mão |
 | `config/anima/copyAnimaTheme.js` | Plugin de webpack: publica `css/themes/anima/*` por cima de **todas** as pastas de tema | À mão |
